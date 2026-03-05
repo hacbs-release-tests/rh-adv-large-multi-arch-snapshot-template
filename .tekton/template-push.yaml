@@ -43,9 +43,10 @@ spec:
       value: "true"
   pipelineRef:
     name: docker-build-multi-platform-oci-ta
-    bundle: quay.io/konflux-ci/tekton-catalog/pipeline-docker-build-multi-platform-oci-ta:latest
+    bundle: quay.io/konflux-ci/tekton-catalog/pipeline-docker-build-multi-platform-oci-ta:devel
   workspaces:
     - name: git-auth
       secret:
         secretName: '{{ git_auth_secret }}'
 status: {}
+
